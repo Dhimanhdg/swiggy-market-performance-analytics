@@ -1,0 +1,34 @@
+Restaurant_Name,Cuisines,Rating,Number_of_Reviews,Cost_for_Two,Locality,Delivery_Time,Kitchen_Type
+Pizza Hut,Pizzas,4.3,8400,300,College Road,40,Dine-In Restaurant
+KFC,Burgers; Fast Food; Rolls & Wraps,4.1,9700,400,College Road,36,Dine-In Restaurant
+Barbeque Nation,North Indian; Barbecue; Kebabs; Biryani; Street Food; Snacks,3.9,1800,600,College Road,46,Dine-In Restaurant
+Burger King,Burgers; American,4.3,39000,350,College Road,30,Dine-In Restaurant
+Domino's Pizza,Pizzas; Italian; Pastas; Desserts,3.9,9200,700,College Road,25,Dine-In Restaurant
+Truth Bowl,North Indian; High Protein; Biryani,4.2,253,500,College Road,40,Cloud Kitchen
+Little Italy,Italian; Pizzas; Pastas; Salads; Desserts,0.0,0,1200,College Road,45,Dine-In Restaurant
+Luscious Layers,Desserts; Cakes & Pastries; Chinese; Italian; Snacks,4.4,10000,350,College Road,34,Dine-In Restaurant
+M2H Shawarma,Rolls & Wraps; Lebanese; Arabian; Snacks; Fast Food,4.2,2700,300,College Road,36,Cloud Kitchen
+Dairy Don (Mg Road),Ice Cream; Desserts; Juices; Beverages; Sweets,4.7,11000,350,College Road,36,Dine-In Restaurant
+Al Arabian Express,Arabian; Tandoor; North Indian; Biryani; Rolls & Wraps,4.6,16000,500,College Road,35,Dine-In Restaurant
+Rudray Rolls,Rolls & Wraps; Snacks; Chinese; Bakery; Bakery,4.2,3800,200,College Road,36,Cloud Kitchen
+Famous Kulfi,Ice Cream; Sweets; Beverages; Bakery; Bakery,4.7,1700,200,College Road,34,Dine-In Restaurant
+Kaka Ka Dhaba,North Indian; Biryani; Tandoor; Chinese; Snacks,4.3,9800,450,College Road,37,Dine-In Restaurant
+Subway,Sandwich; Salads; Wrap; Healthy Food,4.1,3000,350,College Road,34,Dine-In Restaurant
+Big Tawa,Indian,4.3,422,200,College Road,36,Dine-In Restaurant
+Burger Singh(Big Punjabi Burgers),Burgers; Snacks; Desserts; Beverages; Fast Food; American; Indian; Biryani,4.2,1900,300,College Road,39,Cloud Kitchen
+Theobroma,Bakery; Desserts,4.6,2800,400,College Road,32,Dine-In Restaurant
+Dairy Don,Ice Cream; Desserts; Juices; Beverages; Sweets,4.7,12000,360,College Road,31,Dine-In Restaurant
+Sweet Truth - Cake and Desserts,Desserts; Ice Cream; Bakery; Beverages,4.5,2100,450,College Road,36,Cloud Kitchen
+Apsara Ice Creams,Ice Cream; Desserts,4.3,1200,150,College Road,33,Dine-In Restaurant
+The Renaissance Of Modern Cafe,North Indian; Maharashtrian; Thalis; South Indian; Snacks,4.3,2500,200,College Road,39,Dine-In Restaurant
+Hotel Inayat Cafe,North Indian; Biryani; Chinese; Tandoor; Snacks,4.5,36000,400,College Road,44,Dine-In Restaurant
+Thunder Point Juice LoungeItems,Beverages; Sandwich; Snacks; Ice Cream; Tandoor,4.6,2000,200,College Road,39,Dine-In Restaurant
+Hotel Yahoo,North Indian; Tandoor; Chinese; Biryani; Snacks,4.6,12000,650,College Road,44,Dine-In Restaurant
+Dum Safar Biryani,Biryani; Hyderabadi; Kebabs; North Indian; Barbecue,4.0,1600,500,College Road,43,Cloud Kitchen
+Veg Aroma,North Indian; Chinese; Asian; South Indian; Snacks,4.4,12000,300,College Road,39,Dine-In Restaurant
+Faasos - Wraps & Rolls,Rolls & Wraps,4.1,4200,200,College Road,28,Cloud Kitchen
+Behrouz Biryani - Royal Biryani,Biryani; North Indian; Mughlai,4.3,2100,400,College Road,32,Cloud Kitchen
+Oven Story Pizza - Standout Toppings,Pizzas; Italian,4.0,3400,350,College Road,29,Cloud Kitchen
+Firangi Bake,Pastas; Italian; Fast Food,3.9,420,300,College Road,31,Cloud Kitchen
+The Good Bowl,Rice Bowls; North Indian; Healthy,4.1,1500,250,College Road,27,Cloud Kitchen
+Mandarin Oak,Chinese; Asian; Noodles,4.2,1900,350,College Road,30,Cloud Kitchen

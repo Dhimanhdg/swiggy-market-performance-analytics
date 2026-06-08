@@ -1,0 +1,51 @@
+Restaurant_Name,Menu_Category,Item_Name,Price
+Pizza Hut,Signature Pizzas,Veggie Supreme (Personal),279.00
+Pizza Hut,Signature Pizzas,Chicken Supreme (Personal),319.00
+Pizza Hut,Classic Pizzas,Margherita (Personal),179.00
+Pizza Hut,Classic Pizzas,Momo Mia Pizza (Veg),299.00
+Pizza Hut,Classic Pizzas,Tandoori Paneer (Personal),249.00
+Pizza Hut,Appetizers,Spiced Chicken Meatballs,149.00
+Pizza Hut,Appetizers,Garlic Breadstix,99.00
+Pizza Hut,Appetizers,Potato Wedges,119.00
+Pizza Hut,Pastas,Creamy Mushroom Pasta (Veg),199.00
+Pizza Hut,Desserts,Choco Volcano Cake,129.00
+KFC,Chicken Buckets,8 pc Hot & Crispy Chicken Bucket,699.00
+KFC,Burgers,Chicken Zinger Burger,179.00
+KFC,Burgers,Veg Zinger Burger,149.00
+KFC,Chicken Buckets,Popcorn Chicken (Medium),169.00
+KFC,Snacks,Chicken Strips (2 pc),69.00
+KFC,Chicken Rolls,Classic Chicken Roll,119.00
+KFC,Snacks,Peri Peri Chicken Pizzaala,219.00
+KFC,Snacks,French Fries (Large),115.00
+KFC,Chicken Buckets,Chabaaza Bucket,349.00
+KFC,Beverages,Pepsi Black (Can),60.00
+Truth Bowl,High-Protein Bowls,Butter Chicken Protein Bowl,249.00
+Truth Bowl,High-Protein Bowls,Grilled Paneer Salad Bowl,219.00
+Truth Bowl,Keto Specials,Vegan Tofu Quinoa Bowl,289.00
+Truth Bowl,Keto Specials,Low-Carb Keto Rice Bowl,310.00
+Truth Bowl,Vegan Salads,High Protein Sprouted Moong Salad,120.00
+Truth Bowl,High-Protein Bowls,Roasted Chickpea Bowl,189.00
+Truth Bowl,Healthy Desserts,Honey-Drizzle Fruit Medley,140.00
+Truth Bowl,Healthy Desserts,Chia Seed Pudding,160.00
+Truth Bowl,Healthy Desserts,Sugar-Free Oat Cookie,45.00
+Truth Bowl,Beverages,Cold Press Orange Juice,125.00
+M2H Shawarma,Chicken Shawarmas,Classic Chicken Rumali Shawarma,140.00
+M2H Shawarma,Chicken Shawarmas,Whole Meat Shawarma,180.00
+M2H Shawarma,Platters,Open Shawarma Platter,240.00
+M2H Shawarma,Falafel Rolls,Classic Veg Falafel Roll,90.00
+M2H Shawarma,Chicken Shawarmas,Spicy Peri Peri Shawarma,160.00
+M2H Shawarma,Sides,Baked Falafel Bites,95.00
+M2H Shawarma,Sides,Garlic Mayo Dip,25.00
+M2H Shawarma,Sides,Hummus with Pita,120.00
+M2H Shawarma,Sides,Cheese Loaded Fries,130.00
+M2H Shawarma,Beverages,Mint Mojito,80.00
+Luscious Layers,Celebration Cakes,Premium Red Velvet Cake (1 Kg),950.00
+Luscious Layers,Pastry Slices,Chocolate Ganache Pastry,95.00
+Luscious Layers,Pastry Slices,New York Cheesecake Slice,160.00
+Luscious Layers,Pastry Slices,Hazelnut Brownie,85.00
+Luscious Layers,Pastry Slices,Alphonso Mango Pastry,90.00
+Luscious Layers,Celebration Cakes,Black Forest Cake (Half Kg),450.00
+Luscious Layers,Pastry Slices,Sugar-Free Chocolate Mousse,110.00
+Luscious Layers,Ice Cream Scoops,Vanilla Bean Ice Cream,60.00
+Luscious Layers,Pastry Slices,Red Velvet Pastry,100.00
+Luscious Layers,Pastry Slices,Hot Chocolate Lava Cake,85.00
